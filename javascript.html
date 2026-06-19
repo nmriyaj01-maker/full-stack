@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JavaScript Interactivity | Riyaj Shrestha</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fira+Code&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">&#60;RS /&#62;</a>
+      <div class="d-flex align-items-center gap-2 order-lg-last">
+        <button id="darkModeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero-label">Section 5 of 5</p>
+      <h1 class="page-hero-title">JavaScript Interactivity</h1>
+      <p class="page-hero-sub">Bringing web pages to life with dynamic behaviour, DOM manipulation, and real-time interactivity.</p>
+      <div class="d-flex flex-wrap gap-2 mt-3">
+        <span class="concept-pill" style="color:#fde68a;border-color:rgba(253,230,138,.3);background:rgba(253,230,138,.1)">⚡ ES6+</span>
+        <span class="concept-pill" style="color:#86efac;border-color:rgba(134,239,172,.3);background:rgba(134,239,172,.1)">🌳 DOM API</span>
+        <span class="concept-pill" style="color:#a5f3fc;border-color:rgba(165,243,252,.3);background:rgba(165,243,252,.1)">🎯 Events</span>
+        <span class="concept-pill" style="color:#c4b5fd;border-color:rgba(196,181,253,.3);background:rgba(196,181,253,.1)">📦 Objects &amp; Arrays</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── WHAT IS JAVASCRIPT ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <p class="section-label">Definition</p>
+          <h2 class="section-title">What is JavaScript?</h2>
+          <div class="section-divider left"></div>
+          <p style="color:var(--text-muted);line-height:1.8">
+            <strong>JavaScript (JS)</strong> is the world's most widely used programming language and the only language that runs natively in web browsers. While HTML defines the structure and CSS defines the appearance, JavaScript defines the <em>behaviour</em> of a web page.
+          </p>
+          <p style="color:var(--text-muted);line-height:1.8;margin-top:.8rem">
+            JavaScript is a high-level, <strong>interpreted</strong>, dynamically-typed language with first-class functions. It is <strong>event-driven</strong> — code runs in response to user actions (clicks, keypresses, form submissions) or browser events (page load, timers).
+          </p>
+          <p style="color:var(--text-muted);line-height:1.8;margin-top:.8rem">
+            Modern JavaScript (ES6 and beyond) introduced powerful syntax improvements including <strong>arrow functions</strong>, <strong>template literals</strong>, <strong>destructuring</strong>, <strong>Promises</strong>, <strong>async/await</strong>, and ES modules — making JS code more readable, concise, and maintainable.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mt-3">
+            <span class="concept-pill">Dynamic Typing</span>
+            <span class="concept-pill">Event-Driven</span>
+            <span class="concept-pill">Asynchronous</span>
+            <span class="concept-pill">Prototype-Based OOP</span>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <div class="code-block">
+            <span class="code-label">ES6+ JavaScript</span>
+            <span class="code-comment">// Arrow function + template literal</span><br />
+            <span class="code-attr">const</span> greet = (name) =&gt; {<br />
+            &nbsp;&nbsp;<span class="code-attr">return</span> <span class="code-str">`Hello, ${name}! 👋`</span>;<br />
+            };<br /><br />
+            <span class="code-comment">// Destructuring assignment</span><br />
+            <span class="code-attr">const</span> { firstName, age } = student;<br /><br />
+            <span class="code-comment">// Array methods (higher-order functions)</span><br />
+            <span class="code-attr">const</span> scores = [72, 85, 91, 68];<br />
+            <span class="code-attr">const</span> avg = scores<br />
+            &nbsp;&nbsp;.<span class="code-tag">reduce</span>((sum, n) =&gt; sum + n, 0)<br />
+            &nbsp;&nbsp;/ scores.length;<br /><br />
+            <span class="code-comment">// DOM manipulation</span><br />
+            <span class="code-attr">const</span> btn = document.<span class="code-tag">querySelector</span>(<span class="code-str">'#myBtn'</span>);<br />
+            btn.<span class="code-tag">addEventListener</span>(<span class="code-str">'click'</span>, () =&gt; {<br />
+            &nbsp;&nbsp;document.body.classList.<span class="code-tag">toggle</span>(<span class="code-str">'dark'</span>);<br />
+            });
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── INTERACTIVE DEMOS GRID ── -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Live Demonstrations</p>
+        <h2 class="section-title">JavaScript in Action</h2>
+        <div class="section-divider"></div>
+        <p style="color:var(--text-muted);max-width:560px;margin:0 auto">All six demos below are powered entirely by the JavaScript in <code>script.js</code>. Interact with each one to see JS at work.</p>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- DEMO 1: Digital Clock -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-1">
+          <div class="demo-widget">
+            <div class="demo-widget-title">⏰ Demo 1 — Digital Clock</div>
+            <div id="clockDisplay">00:00:00</div>
+            <div id="dateDisplay" style="color:var(--text-muted);text-align:center;font-size:.85rem;margin-top:.3rem">Loading...</div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:1rem;line-height:1.6">
+              Uses <code>setInterval()</code> to call <code>new Date()</code> every 1000ms. <code>String.padStart(2,'0')</code> ensures two-digit formatting. Updates the DOM via <code>textContent</code>.
+            </p>
+          </div>
+        </div>
+
+        <!-- DEMO 2: Theme Toggle -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-2">
+          <div class="demo-widget">
+            <div class="demo-widget-title">🌙 Demo 2 — Theme Toggle</div>
+            <div id="themeDemoBg" class="theme-demo-bg light-theme">
+              <div id="themeLabel" style="font-weight:600;margin-bottom:.5rem;font-size:.9rem">☀️ Light Mode</div>
+              <div style="font-size:.8rem;opacity:.7">Click the pill to toggle</div>
+              <div id="demoPill" class="theme-toggle-pill" role="button" aria-label="Toggle theme" tabindex="0">
+                <div class="toggle-thumb"></div>
+              </div>
+            </div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:1rem;line-height:1.6">
+              Toggles a CSS class with <code>classList.toggle()</code>. Saves preference using <code>localStorage</code>. The global dark mode toggle in the navbar uses the same technique across all pages.
+            </p>
+          </div>
+        </div>
+
+        <!-- DEMO 3: Character Counter -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-3">
+          <div class="demo-widget">
+            <div class="demo-widget-title">📝 Demo 3 — Character Counter</div>
+            <textarea id="charInput" class="char-counter-input" placeholder="Start typing here..." maxlength="200"></textarea>
+            <div class="char-bar"><div id="charBarFill" class="char-bar-fill"></div></div>
+            <div style="display:flex;justify-content:space-between;font-size:.82rem;color:var(--text-muted);margin-top:.4rem">
+              <span>Chars: <strong id="charCount" style="color:var(--primary)">0</strong> / 200</span>
+              <span>Words: <strong id="wordCount" style="color:var(--primary)">0</strong></span>
+            </div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:.8rem;line-height:1.6">
+              Listens to the <code>'input'</code> event on the <code>&lt;textarea&gt;</code>. Counts characters with <code>string.length</code> and words by splitting on whitespace with a regex.
+            </p>
+          </div>
+        </div>
+
+        <!-- DEMO 4: Calculator -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-4">
+          <div class="demo-widget">
+            <div class="demo-widget-title">🔢 Demo 4 — Calculator</div>
+            <div id="calcDisplay" class="calc-display">0</div>
+            <div id="calcGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem">
+              <!-- Row 1 -->
+              <button class="calc-btn calc-btn-clear" data-val="C">C</button>
+              <button class="calc-btn calc-btn-op" data-val="⌫">⌫</button>
+              <button class="calc-btn calc-btn-op" data-val="%">%</button>
+              <button class="calc-btn calc-btn-op" data-val="÷">÷</button>
+              <!-- Row 2 -->
+              <button class="calc-btn calc-btn-num" data-val="7">7</button>
+              <button class="calc-btn calc-btn-num" data-val="8">8</button>
+              <button class="calc-btn calc-btn-num" data-val="9">9</button>
+              <button class="calc-btn calc-btn-op" data-val="×">×</button>
+              <!-- Row 3 -->
+              <button class="calc-btn calc-btn-num" data-val="4">4</button>
+              <button class="calc-btn calc-btn-num" data-val="5">5</button>
+              <button class="calc-btn calc-btn-num" data-val="6">6</button>
+              <button class="calc-btn calc-btn-op" data-val="-">−</button>
+              <!-- Row 4 -->
+              <button class="calc-btn calc-btn-num" data-val="1">1</button>
+              <button class="calc-btn calc-btn-num" data-val="2">2</button>
+              <button class="calc-btn calc-btn-num" data-val="3">3</button>
+              <button class="calc-btn calc-btn-op" data-val="+">+</button>
+              <!-- Row 5 -->
+              <button class="calc-btn calc-btn-num" data-val="0" style="grid-column:span 2">0</button>
+              <button class="calc-btn calc-btn-num" data-val=".">.</button>
+              <button class="calc-btn calc-btn-eq" data-val="=">=</button>
+            </div>
+            <p style="font-size:.78rem;color:var(--text-muted);margin-top:.8rem;line-height:1.5">
+              Uses <strong>event delegation</strong> on the grid — one listener handles all button clicks via <code>e.target.closest('.calc-btn')</code> and <code>data-val</code> attributes. Evaluates safely using <code>Function()</code>.
+            </p>
+          </div>
+        </div>
+
+        <!-- DEMO 5: Quote Generator -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-1">
+          <div class="demo-widget">
+            <div class="demo-widget-title">💬 Demo 5 — Quote Generator</div>
+            <div style="background:rgba(37,99,235,.05);border-radius:10px;padding:1.2rem;border-left:3px solid var(--primary);min-height:120px;display:flex;flex-direction:column;justify-content:center">
+              <div id="quoteText" style="font-style:italic;font-size:.95rem;line-height:1.7;color:var(--text)"></div>
+              <div id="quoteAuthor" style="font-weight:700;color:var(--primary);font-size:.85rem;margin-top:.5rem"></div>
+            </div>
+            <button id="newQuoteBtn" class="btn-primary-custom w-100 justify-content-center mt-3" style="font-size:.88rem">
+              ✨ New Quote
+            </button>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:.8rem;line-height:1.6">
+              Stores quotes in a JavaScript <strong>array of objects</strong>. Uses <code>Math.random()</code> to pick a random index, with logic to prevent the same quote appearing twice in a row.
+            </p>
+          </div>
+        </div>
+
+        <!-- DEMO 6: To-Do List -->
+        <div class="col-md-6 col-xl-4 reveal reveal-delay-2">
+          <div class="demo-widget">
+            <div class="demo-widget-title">✅ Demo 6 — To-Do List</div>
+            <div style="display:flex;gap:.5rem;margin-bottom:.5rem">
+              <input type="text" id="todoInput" placeholder="Add a task..." />
+              <button id="todoAddBtn" class="btn btn-primary btn-sm px-3" style="border-radius:10px;white-space:nowrap">+ Add</button>
+            </div>
+            <ul id="todoList" class="todo-list"></ul>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:.8rem;line-height:1.6">
+              Creates/deletes DOM elements dynamically with <code>createElement()</code> and <code>appendChild()</code>. Uses <code>localStorage</code> so tasks persist between page refreshes. Supports the Enter key via <code>keydown</code> events.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── JAVASCRIPT CONCEPTS ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Core Concepts</p>
+        <h2 class="section-title">JavaScript Fundamentals Explained</h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Variables -->
+        <div class="col-lg-6 reveal reveal-delay-1">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-blue">📦</div>
+              <h5 style="font-family:var(--font-display);margin:0">Variables</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Variables store data values. ES6 introduced <code>let</code> (block-scoped, reassignable) and <code>const</code> (block-scoped, cannot be reassigned) as replacements for the older <code>var</code>. Best practice is to default to <code>const</code> and only use <code>let</code> when reassignment is needed.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-attr">const</span> name = <span class="code-str">'Riyaj'</span>; <span class="code-comment">// immutable</span><br />
+              <span class="code-attr">let</span> score = 0; <span class="code-comment">// can change</span><br />
+              score = 95; <span class="code-comment">// ✅ allowed</span><br />
+              <span class="code-comment">// name = 'Other'; // ❌ TypeError</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Functions -->
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-cyan">⚙️</div>
+              <h5 style="font-family:var(--font-display);margin:0">Functions</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Functions are reusable blocks of code. ES6 introduced <strong>arrow functions</strong> (<code>() =&gt; {}</code>), which have a more concise syntax and do not bind their own <code>this</code>. Functions are first-class citizens in JS — they can be assigned to variables and passed as arguments.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-comment">// Traditional function</span><br />
+              <span class="code-attr">function</span> <span class="code-tag">add</span>(a, b) { <span class="code-attr">return</span> a + b; }<br /><br />
+              <span class="code-comment">// Arrow function (ES6)</span><br />
+              <span class="code-attr">const</span> <span class="code-tag">add</span> = (a, b) =&gt; a + b;<br /><br />
+              <span class="code-comment">// Higher-order function</span><br />
+              [1,2,3].<span class="code-tag">map</span>(n =&gt; n * 2); <span class="code-comment">// [2,4,6]</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arrays -->
+        <div class="col-lg-6 reveal reveal-delay-3">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-purple">📋</div>
+              <h5 style="font-family:var(--font-display);margin:0">Arrays</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Arrays hold ordered lists of values. JavaScript's built-in array methods — <code>map()</code>, <code>filter()</code>, <code>reduce()</code>, <code>find()</code>, <code>forEach()</code> — enable powerful <strong>declarative data transformations</strong> without writing complex loops.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-attr">const</span> marks = [72, 85, 91, 68, 95];<br /><br />
+              <span class="code-comment">// Filter passing marks (≥70)</span><br />
+              <span class="code-attr">const</span> passed = marks.<span class="code-tag">filter</span>(m =&gt; m &gt;= 70);<br />
+              <span class="code-comment">// [72, 85, 91, 95]</span><br /><br />
+              <span class="code-comment">// Calculate average</span><br />
+              <span class="code-attr">const</span> avg = marks.<span class="code-tag">reduce</span>((s,m) =&gt; s+m, 0) / marks.length;<br />
+              <span class="code-comment">// 82.2</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Objects -->
+        <div class="col-lg-6 reveal reveal-delay-4">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-green">🔷</div>
+              <h5 style="font-family:var(--font-display);margin:0">Objects</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Objects store key-value pairs and represent real-world entities. In JavaScript, almost everything is an object. ES6 introduced <strong>shorthand property syntax</strong>, <strong>computed keys</strong>, and <strong>object destructuring</strong> to make working with objects more ergonomic.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-attr">const</span> student = {<br />
+              &nbsp;&nbsp;name: <span class="code-str">'Riyaj'</span>,<br />
+              &nbsp;&nbsp;age: 21,<br />
+              &nbsp;&nbsp;<span class="code-tag">greet</span>() { <span class="code-attr">return</span> <span class="code-str">`Hi, I'm ${this.name}`</span>; }<br />
+              };<br /><br />
+              <span class="code-comment">// Destructuring</span><br />
+              <span class="code-attr">const</span> { name, age } = student;<br />
+              student.<span class="code-tag">greet</span>(); <span class="code-comment">// "Hi, I'm Riyaj"</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- DOM Manipulation -->
+        <div class="col-lg-6 reveal reveal-delay-1">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-orange">🌳</div>
+              <h5 style="font-family:var(--font-display);margin:0">DOM Manipulation</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              The <strong>Document Object Model (DOM)</strong> is the browser's in-memory representation of an HTML page. JavaScript can read and modify every element, attribute, and text node — enabling fully dynamic web applications without page reloads.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-comment">// Select an element</span><br />
+              <span class="code-attr">const</span> el = document.<span class="code-tag">querySelector</span>(<span class="code-str">'#title'</span>);<br /><br />
+              <span class="code-comment">// Modify content &amp; style</span><br />
+              el.textContent = <span class="code-str">'Hello!'</span>;<br />
+              el.style.color = <span class="code-str">'#2563eb'</span>;<br />
+              el.classList.<span class="code-tag">add</span>(<span class="code-str">'highlight'</span>);<br /><br />
+              <span class="code-comment">// Create &amp; append new element</span><br />
+              <span class="code-attr">const</span> p = document.<span class="code-tag">createElement</span>(<span class="code-str">'p'</span>);<br />
+              document.body.<span class="code-tag">appendChild</span>(p);
+            </div>
+          </div>
+        </div>
+
+        <!-- Events -->
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="icon-circle icon-circle-blue">🎯</div>
+              <h5 style="font-family:var(--font-display);margin:0">Events</h5>
+            </div>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Events are signals that something has happened in the browser. JavaScript uses <code>addEventListener()</code> to attach event handler functions. Common events include <code>click</code>, <code>input</code>, <code>submit</code>, <code>keydown</code>, <code>scroll</code>, and <code>DOMContentLoaded</code>.
+            </p>
+            <div class="code-block" style="font-size:.82rem">
+              <span class="code-comment">// Click event</span><br />
+              btn.<span class="code-tag">addEventListener</span>(<span class="code-str">'click'</span>, (e) =&gt; {<br />
+              &nbsp;&nbsp;console.<span class="code-tag">log</span>(<span class="code-str">'Button clicked!'</span>, e);<br />
+              });<br /><br />
+              <span class="code-comment">// Keyboard event</span><br />
+              input.<span class="code-tag">addEventListener</span>(<span class="code-str">'keydown'</span>, (e) =&gt; {<br />
+              &nbsp;&nbsp;<span class="code-attr">if</span> (e.key === <span class="code-str">'Enter'</span>) <span class="code-tag">submit</span>();<br />
+              });<br /><br />
+              <span class="code-comment">// Intersection Observer (scroll)</span><br />
+              <span class="code-attr">new</span> <span class="code-tag">IntersectionObserver</span>(callback);
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REFLECTION ── -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="row justify-content-center reveal">
+        <div class="col-lg-8">
+          <p class="section-label">Reflection</p>
+          <h2 class="section-title">What I Learned from JavaScript</h2>
+          <div class="section-divider left"></div>
+          <div class="reflection-box">
+            <p style="color:var(--text-muted);line-height:1.85;margin-bottom:.8rem">
+              JavaScript was the most challenging but ultimately the most rewarding technology in this module. The initial learning curve — understanding scope, closures, asynchronous behaviour, and the event loop — felt steep. But once these concepts clicked, I could see how they all connect to form an extremely powerful and expressive language.
+            </p>
+            <p style="color:var(--text-muted);line-height:1.85;margin-bottom:.8rem">
+              The six interactive demos on this page represent real applications of JS concepts. The <strong>calculator</strong> taught me about event delegation — instead of attaching 16 separate event listeners, I attached just one to the parent grid and used <code>e.target.closest()</code> to identify which button was clicked. This is a pattern used throughout professional codebases.
+            </p>
+            <p style="color:var(--text-muted);line-height:1.85;margin-bottom:.8rem">
+              The <strong>Intersection Observer</strong> API, which powers the scroll-reveal animations on every page, was a particularly exciting discovery. It allowed me to implement smooth, performant animations without any scroll event listeners — which would have caused performance issues on older approaches.
+            </p>
+            <p style="color:var(--text-muted);line-height:1.85;margin:0">
+              Overall, this module gave me a solid foundation in front-end JavaScript. My next goal is to apply these skills on the back-end using <strong>Node.js</strong>, which uses the same language I've practised here — making the transition to full stack development a natural progression.
+            </p>
+          </div>
+          <div class="mt-4 d-flex flex-wrap gap-3">
+            <a href="index.html" class="btn-outline-custom">← Back to Home</a>
+            <a href="fullstack.html" class="btn-primary-custom">Review Full Stack →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PORTFOLIO SUMMARY ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Portfolio Complete</p>
+        <h2 class="section-title">All Topics Covered</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="row g-3 justify-content-center reveal">
+        <div class="col-sm-6 col-lg-4 col-xl">
+          <a href="fullstack.html" class="skill-card">
+            <span class="skill-icon">🖥️</span>
+            <div class="skill-name">Full Stack Dev</div>
+            <div class="skill-desc">Architecture, layers, technologies</div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl">
+          <a href="html.html" class="skill-card">
+            <span class="skill-icon">📄</span>
+            <div class="skill-name">HTML</div>
+            <div class="skill-desc">Semantics, forms, accessibility</div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl">
+          <a href="css.html" class="skill-card">
+            <span class="skill-icon">🎨</span>
+            <div class="skill-name">CSS</div>
+            <div class="skill-desc">Animations, Flexbox, Grid</div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl">
+          <a href="bootstrap.html" class="skill-card">
+            <span class="skill-icon">⚡</span>
+            <div class="skill-name">Bootstrap</div>
+            <div class="skill-desc">Grid, components, responsive</div>
+          </a>
+        </div>
+        <div class="col-sm-6 col-lg-4 col-xl">
+          <a href="javascript.html" class="skill-card">
+            <span class="skill-icon">✨</span>
+            <div class="skill-name">JavaScript</div>
+            <div class="skill-desc">DOM, events, ES6+</div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <div class="footer-brand">&#60;Riyaj Shrestha /&#62;</div>
+          <p style="font-size:.85rem;opacity:.6;margin:.3rem 0 0">Aspiring Full Stack Developer</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <div class="d-flex justify-content-center justify-content-md-end gap-3 mb-2">
+            <a href="index.html">Home</a>
+            <a href="fullstack.html">Full Stack</a>
+            <a href="html.html">HTML</a>
+            <a href="css.html">CSS</a>
+            <a href="bootstrap.html">Bootstrap</a>
+            <a href="javascript.html">JavaScript</a>
+          </div>
+          <p style="font-size:.82rem;opacity:.5;margin:0">&copy; 2025 Riyaj Shrestha. Built with HTML, CSS, Bootstrap &amp; JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

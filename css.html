@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CSS Styling | Riyaj Shrestha</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Fira+Code&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">&#60;RS /&#62;</a>
+      <div class="d-flex align-items-center gap-2 order-lg-last">
+        <button id="darkModeToggle" aria-label="Toggle dark mode">🌙</button>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+      </div>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-1 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="fullstack.html">Full Stack</a></li>
+          <li class="nav-item"><a class="nav-link" href="html.html">HTML</a></li>
+          <li class="nav-item"><a class="nav-link" href="css.html">CSS</a></li>
+          <li class="nav-item"><a class="nav-link" href="bootstrap.html">Bootstrap</a></li>
+          <li class="nav-item"><a class="nav-link" href="javascript.html">JavaScript</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero-label">Section 3 of 5</p>
+      <h1 class="page-hero-title">CSS Styling &amp; Design</h1>
+      <p class="page-hero-sub">Turning raw structure into beautiful, responsive, and animated experiences.</p>
+    </div>
+  </section>
+
+  <!-- ── WHAT IS CSS ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal">
+          <p class="section-label">Definition</p>
+          <h2 class="section-title">What is CSS?</h2>
+          <div class="section-divider left"></div>
+          <p style="color:var(--text-muted);line-height:1.8">
+            <strong>CSS (Cascading Style Sheets)</strong> is the language used to describe the presentation of HTML documents. While HTML provides the structure, CSS controls every visual aspect — colours, fonts, spacing, layout, and animations.
+          </p>
+          <p style="color:var(--text-muted);line-height:1.8;margin-top:.8rem">
+            The "cascading" part refers to how styles are prioritised and inherited. A style defined in a parent element can cascade down to its children, and more specific selectors override less specific ones. This cascade, combined with the <strong>box model</strong>, forms the foundation of all CSS layouts.
+          </p>
+          <p style="color:var(--text-muted);line-height:1.8;margin-top:.8rem">
+            Modern CSS — especially CSS3 — introduced powerful features like <strong>Flexbox</strong>, <strong>Grid</strong>, <strong>custom properties (variables)</strong>, and smooth <strong>animations and transitions</strong>, dramatically expanding what designers can achieve without JavaScript.
+          </p>
+        </div>
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <div class="code-block">
+            <span class="code-label">CSS3</span>
+            <span class="code-comment">/* CSS Custom Property (Variable) */</span><br />
+            <span class="code-attr">:root</span> {<br />
+            &nbsp;&nbsp;<span class="code-str">--primary</span>: #2563eb;<br />
+            &nbsp;&nbsp;<span class="code-str">--radius</span>: 12px;<br />
+            }<br /><br />
+            <span class="code-comment">/* Selector + properties */</span><br />
+            <span class="code-attr">.card</span> {<br />
+            &nbsp;&nbsp;<span class="code-tag">background</span>: <span class="code-str">white</span>;<br />
+            &nbsp;&nbsp;<span class="code-tag">border-radius</span>: <span class="code-str">var(--radius)</span>;<br />
+            &nbsp;&nbsp;<span class="code-tag">padding</span>: <span class="code-str">2rem</span>;<br />
+            &nbsp;&nbsp;<span class="code-tag">transition</span>: <span class="code-str">transform 0.3s ease</span>;<br />
+            }<br /><br />
+            <span class="code-comment">/* Pseudo-class — hover state */</span><br />
+            <span class="code-attr">.card:hover</span> {<br />
+            &nbsp;&nbsp;<span class="code-tag">transform</span>: <span class="code-str">translateY(-6px)</span>;<br />
+            &nbsp;&nbsp;<span class="code-tag">box-shadow</span>: <span class="code-str">0 8px 40px rgba(37,99,235,.2)</span>;<br />
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CSS DEMONSTRATIONS ── -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Live Demonstrations</p>
+        <h2 class="section-title">CSS in Action</h2>
+        <div class="section-divider"></div>
+        <p style="color:var(--text-muted);max-width:560px;margin:0 auto">Hover or interact with each example below to see CSS properties come to life.</p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Demo 1: Colour -->
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+          <div class="css-demo-card">
+            <h6 style="font-family:var(--font-display);font-size:.95rem;margin-bottom:1rem">🎨 Example 1: Colour</h6>
+            <div class="color-demo">
+              <div class="swatch" style="background:linear-gradient(135deg,#2563eb,#1d4ed8)" title="Primary Blue"></div>
+              <div class="swatch" style="background:linear-gradient(135deg,#38bdf8,#0284c7)" title="Accent Cyan"></div>
+              <div class="swatch" style="background:linear-gradient(135deg,#818cf8,#6366f1)" title="Accent Purple"></div>
+              <div class="swatch" style="background:linear-gradient(135deg,#34d399,#10b981)" title="Success Green"></div>
+            </div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:.5rem">Using <code>background</code>, <code>linear-gradient</code>, and CSS color values to create visually cohesive palettes.</p>
+          </div>
+        </div>
+
+        <!-- Demo 2: Hover -->
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+          <div class="css-demo-card">
+            <h6 style="font-family:var(--font-display);font-size:.95rem;margin-bottom:1rem">🖱️ Example 2: Hover Effects</h6>
+            <button class="hover-demo-btn">Hover over me!</button>
+            <button class="hover-demo-btn" style="background:var(--primary);color:#fff;border-color:var(--primary)">I'm already styled</button>
+            <button class="hover-demo-btn" style="border-color:#10b981;color:#10b981">Green variant</button>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:.5rem">Using <code>:hover</code> pseudo-class with <code>transition</code> to create smooth interactive effects.</p>
+          </div>
+        </div>
+
+        <!-- Demo 3: Transitions -->
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+          <div class="css-demo-card text-center">
+            <h6 style="font-family:var(--font-display);font-size:.95rem;margin-bottom:1rem">🔄 Example 3: Transitions</h6>
+            <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:1rem">Hover the shape below:</p>
+            <div class="transition-box" title="Hover me!">✦</div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:1rem">Uses <code>border-radius</code> and <code>transform</code> transitions — changing shape, size, and rotation smoothly.</p>
+          </div>
+        </div>
+
+        <!-- Demo 4: Animations -->
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-4">
+          <div class="css-demo-card text-center">
+            <h6 style="font-family:var(--font-display);font-size:.95rem;margin-bottom:1rem">💫 Example 4: Animations</h6>
+            <p style="font-size:.82rem;color:var(--text-muted);margin-bottom:1rem">CSS <code>@keyframes</code> animation:</p>
+            <div class="anim-box"></div>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:1rem">A CSS-only animation with <code>@keyframes</code>, <code>animation-timing-function</code>, and <code>animation-iteration-count: infinite</code>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── HOVER CARD SHOWCASE ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Interactive Demo</p>
+        <h2 class="section-title">Hover Animation Cards</h2>
+        <div class="section-divider"></div>
+        <p style="color:var(--text-muted);max-width:500px;margin:0 auto">Hover each card to reveal a hidden label — demonstrating CSS pseudo-classes, transitions, and overflow control.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
+          <div class="hover-showcase-card" data-label="Hover effects in CSS!">
+            <span class="hsc-icon">🌈</span>
+            <div class="hsc-title">CSS Gradients</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
+          <div class="hover-showcase-card" data-label="transform: translateY(-8px)">
+            <span class="hsc-icon">🏗️</span>
+            <div class="hsc-title">Transforms</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
+          <div class="hover-showcase-card" data-label="transition: all 0.4s ease">
+            <span class="hsc-icon">⚡</span>
+            <div class="hsc-title">Transitions</div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-4">
+          <div class="hover-showcase-card" data-label="box-shadow &amp; borders">
+            <span class="hsc-icon">✨</span>
+            <div class="hsc-title">Shadows</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CSS LAYOUTS ── -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Layout Techniques</p>
+        <h2 class="section-title">Flexbox &amp; Grid</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="row g-5 align-items-start">
+
+        <!-- Flexbox -->
+        <div class="col-lg-6 reveal reveal-delay-1">
+          <div class="glass-card p-4">
+            <h4 style="font-family:var(--font-display);font-size:1.15rem;margin-bottom:1rem">📦 CSS Flexbox</h4>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              Flexbox is a one-dimensional layout model — ideal for arranging items in a row or column. It excels at distributing space and aligning items within a container, even when their sizes are unknown.
+            </p>
+
+            <!-- Live flexbox demo -->
+            <div style="background:rgba(37,99,235,.06);border-radius:10px;padding:1rem;border:1px dashed rgba(37,99,235,.3);margin-bottom:1rem">
+              <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:.7rem"><code>display:flex; justify-content:space-between; align-items:center</code></p>
+              <div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem">
+                <div style="background:var(--primary);color:#fff;padding:.5rem 1rem;border-radius:8px;font-size:.82rem;font-weight:600">Item A</div>
+                <div style="background:var(--accent);color:#1e293b;padding:.5rem 1rem;border-radius:8px;font-size:.82rem;font-weight:600">Item B</div>
+                <div style="background:#818cf8;color:#fff;padding:.5rem 1rem;border-radius:8px;font-size:.82rem;font-weight:600">Item C</div>
+              </div>
+            </div>
+
+            <div class="code-block" style="font-size:.8rem">
+              <span class="code-attr">.flex-container</span> {<br />
+              &nbsp;&nbsp;<span class="code-tag">display</span>: <span class="code-str">flex</span>;<br />
+              &nbsp;&nbsp;<span class="code-tag">justify-content</span>: <span class="code-str">space-between</span>;<br />
+              &nbsp;&nbsp;<span class="code-tag">align-items</span>: <span class="code-str">center</span>;<br />
+              &nbsp;&nbsp;<span class="code-tag">gap</span>: <span class="code-str">1rem</span>;<br />
+              }
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="col-lg-6 reveal reveal-delay-2">
+          <div class="glass-card p-4">
+            <h4 style="font-family:var(--font-display);font-size:1.15rem;margin-bottom:1rem">🏁 CSS Grid</h4>
+            <p style="color:var(--text-muted);font-size:.9rem;line-height:1.7;margin-bottom:1rem">
+              CSS Grid is a two-dimensional layout system — it can handle both rows and columns simultaneously. It is the most powerful tool available for creating complex, responsive page layouts.
+            </p>
+
+            <!-- Live grid demo -->
+            <div style="background:rgba(56,189,248,.06);border-radius:10px;padding:1rem;border:1px dashed rgba(56,189,248,.4);margin-bottom:1rem">
+              <p style="font-size:.78rem;color:var(--text-muted);margin-bottom:.7rem"><code>display:grid; grid-template-columns: repeat(3, 1fr)</code></p>
+              <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem">
+                <div style="background:#0284c7;color:#fff;padding:.6rem;text-align:center;border-radius:6px;font-size:.78rem;font-weight:600">Col 1</div>
+                <div style="background:#0284c7;color:#fff;padding:.6rem;text-align:center;border-radius:6px;font-size:.78rem;font-weight:600">Col 2</div>
+                <div style="background:#0284c7;color:#fff;padding:.6rem;text-align:center;border-radius:6px;font-size:.78rem;font-weight:600">Col 3</div>
+                <div style="background:rgba(2,132,199,.4);padding:.6rem;text-align:center;border-radius:6px;font-size:.78rem;font-weight:600;grid-column:span 3;color:#0284c7">Spans all 3 columns</div>
+              </div>
+            </div>
+
+            <div class="code-block" style="font-size:.8rem">
+              <span class="code-attr">.grid-container</span> {<br />
+              &nbsp;&nbsp;<span class="code-tag">display</span>: <span class="code-str">grid</span>;<br />
+              &nbsp;&nbsp;<span class="code-tag">grid-template-columns</span>: <span class="code-str">repeat(3, 1fr)</span>;<br />
+              &nbsp;&nbsp;<span class="code-tag">gap</span>: <span class="code-str">1rem</span>;<br />
+              }<br />
+              <span class="code-attr">.span-all</span> { <span class="code-tag">grid-column</span>: <span class="code-str">1 / -1</span>; }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── DESIGN PRINCIPLES ── -->
+  <section class="section-padding section-light">
+    <div class="container">
+      <div class="text-center mb-5 reveal">
+        <p class="section-label">Theory</p>
+        <h2 class="section-title">Modern Design Principles</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-1">
+          <div class="glass-card p-4 text-center h-100">
+            <div style="font-size:2rem;margin-bottom:.7rem">⬜</div>
+            <h5 style="font-family:var(--font-display);font-size:1rem">White Space</h5>
+            <p style="font-size:.87rem;color:var(--text-muted)">Generous padding and margins allow content to breathe, reducing cognitive load and guiding the user's eye through the page hierarchy.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-2">
+          <div class="glass-card p-4 text-center h-100">
+            <div style="font-size:2rem;margin-bottom:.7rem">🌓</div>
+            <h5 style="font-family:var(--font-display);font-size:1rem">Contrast</h5>
+            <p style="font-size:.87rem;color:var(--text-muted)">Sufficient colour contrast between text and background (WCAG AA requires a ratio of at least 4.5:1) ensures readability for all users, including those with visual impairments.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-3">
+          <div class="glass-card p-4 text-center h-100">
+            <div style="font-size:2rem;margin-bottom:.7rem">🔤</div>
+            <h5 style="font-family:var(--font-display);font-size:1rem">Typography</h5>
+            <p style="font-size:.87rem;color:var(--text-muted)">A deliberate type system — pairing a display face for headings with a legible body face, with consistent sizing and line-height — establishes personality and readability.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3 reveal reveal-delay-4">
+          <div class="glass-card p-4 text-center h-100">
+            <div style="font-size:2rem;margin-bottom:.7rem">📱</div>
+            <h5 style="font-family:var(--font-display);font-size:1rem">Responsive Design</h5>
+            <p style="font-size:.87rem;color:var(--text-muted)">Using relative units (<code>rem</code>, <code>%</code>, <code>vw</code>), media queries, and fluid grids ensures the layout adapts gracefully to any screen size.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── REFLECTION ── -->
+  <section class="section-padding section-alt">
+    <div class="container">
+      <div class="row justify-content-center reveal">
+        <div class="col-lg-8">
+          <p class="section-label">Reflection</p>
+          <h2 class="section-title">What I Learned from CSS</h2>
+          <div class="section-divider left"></div>
+          <div class="reflection-box">
+            <p style="color:var(--text-muted);line-height:1.85;margin-bottom:.8rem">
+              CSS began as a mystery to me — I could write the rules, but I struggled to predict the outcome. The key breakthrough came when I truly understood the <strong>box model</strong> and how <code>padding</code>, <code>border</code>, and <code>margin</code> interact. Once that clicked, troubleshooting layout issues became far less frustrating.
+            </p>
+            <p style="color:var(--text-muted);line-height:1.85;margin-bottom:.8rem">
+              <strong>Flexbox</strong> was a genuine game-changer. Being able to centre an element with just <code>display:flex; align-items:center; justify-content:center</code> felt almost magical compared to older positioning hacks. Grid took that further, enabling me to build the multi-column layouts you see throughout this portfolio.
+            </p>
+            <p style="color:var(--text-muted);line-height:1.85;margin:0">
+              I'm most proud of the <strong>dark mode implementation</strong> in this portfolio. Using CSS custom properties (variables) meant I only needed to redefine a handful of colour values on the <code>body.dark-mode</code> class and the entire site theme updated instantly — a testament to the power of well-structured CSS architecture.
+            </p>
+          </div>
+          <div class="mt-4">
+            <a href="bootstrap.html" class="btn-primary-custom">Next: Bootstrap Framework →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+          <div class="footer-brand">&#60;Riyaj Shrestha /&#62;</div>
+          <p style="font-size:.85rem;opacity:.6;margin:.3rem 0 0">Aspiring Full Stack Developer</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p style="font-size:.82rem;opacity:.5;margin:0">&copy; 2025 Riyaj Shrestha. Built with HTML, CSS, Bootstrap &amp; JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
